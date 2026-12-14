@@ -3,7 +3,7 @@
 
 package:
   name: r-r2jags
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: df06b8f919eed8dd65bca29bbe7e337718142734d6a31818ce1e49db8faee14c
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
